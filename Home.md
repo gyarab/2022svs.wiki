@@ -1,4 +1,4 @@
-## SVS
+## Studentský vývojový server
 Server je k dispozici pouze žákům Gymnázia Arabská. Studenti mohou tento server využívat ke zveřejnění svých různorodých studentských projektů a ročníkových prací. 
 
 ## Kontakt na administrátory
