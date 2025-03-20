@@ -11,20 +11,20 @@ Na server jsou nasměrované domény, které můžete využít zdarma:
 
 ### `register`
 
- - Syntax: `avava-web register <domena>`
  - Popis: Registrace nové domény
+ - Syntax: `avava-web register <domena>`
  - Příklad: `sudo avava-web register mujweb.svs.gyarab.cz`
 
 ### `unregister`
 
- - Syntax: `avava-web unregister <domena>`
  - Popis: Smazání existující domény
+ - Syntax: `avava-web unregister <domena>`
  - Příklad: `sudo avava-web unregister mujweb.svs.gyarab.cz`
 
 ### `list`
 
- - Syntax: `avava-web list`
  - Popis: Vypsání vašich registrovaných domén a jejich interních portů
+ - Syntax: `avava-web list`
  - Příklad: `sudo avava-web list`
 
 ## `avava-mysql`
@@ -35,20 +35,20 @@ Skript pro správu MySQL databází
 
 ### `new`
 
- - Sxntax: `avava-mysql new <popisek>`
  - Popis: vytvoří novou databázi s popiskem `<popisek>`, popisek je jen pro referenci, protože název databáze bude vygenerován automaticky.
+ - Sxntax: `avava-mysql new <popisek>`
  - Příklad: `sudo avava-mysql new test`
 
 ### `delete`
 
- - Syntax: `avava-mysql delete <nazev>`
  - Popis: Smaže databázi, je nutné použít jméno databáze, ne její referenční popisek. 
+ - Syntax: `avava-mysql delete <nazev>`
  - Příklad: `sudo avava-mysql delete db1234`
 
 ### `list`
 
- - Syntax: `avava-mysql list`
  - Popis: Vypíše všechny vaše databáze.
+ - Syntax: `avava-mysql list`
  - Příklad: `sudo avava-mysql list`
 
 ## avava-psql
