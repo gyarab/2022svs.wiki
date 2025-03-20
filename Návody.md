@@ -1,6 +1,8 @@
-Tato stránka obsahuje návody na spuštění různých aplikací. Než začnete přečtěte si info na [domovské stránce](https://github.com/gyarab/2022svs/wiki)
+Tato stránka obsahuje návody na spuštění různých aplikací. Než začnete přečtěte si info na [domovské stránce](https://github.com/gyarab/2022svs/wiki).
 
 ## Django
+
+Návod na spuštění django aplikace na SVS.
 
 ### Registrace domény
 
