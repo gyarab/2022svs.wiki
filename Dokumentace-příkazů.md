@@ -1,6 +1,6 @@
 Na serveru se nachází pár nestandartních příkazů pro správu různých služeb. Návody k nim lze nalézt na této stránce.
 
-## `avava-web`
+## avava-web
 
 Vyžaduje `sudo`: ✅
 
@@ -9,18 +9,21 @@ Skript pro automatickou registraci domény a HTTP(S) serveru.
 Na server jsou nasměrované domény, které můžete využít zdarma:
   - *.svs.gyarab.cz
 
-### `avava-web register <domena>`
+### `register`
 
+ - Syntax: `avava-web register <domena>`
  - Popis: Registrace nové domény
  - Příklad: `sudo avava-web register mujweb.svs.gyarab.cz`
 
-### `avava-web unregister <domena>`
+### `unregister`
 
+ - Syntax: `avava-web unregister <domena>`
  - Popis: Smazání existující domény
  - Příklad: `sudo avava-web unregister mujweb.svs.gyarab.cz`
 
-### `avava-web list`
+### `list`
 
+ - Syntax: `avava-web list`
  - Popis: Vypsání vašich registrovaných domén a jejich interních portů
  - Příklad: `sudo avava-web list`
 
@@ -30,22 +33,26 @@ Vyžaduje `sudo`: ✅
 
 Skript pro správu MySQL databází
 
-### `avava-mysql new <popisek>`
+### `new`
 
+ - Sxntax: `avava-mysql new <popisek>`
  - Popis: vytvoří novou databázi s popiskem `<popisek>`, popisek je jen pro referenci, protože název databáze bude vygenerován automaticky.
  - Příklad: `sudo avava-mysql new test`
 
-### `avava-mysql delete <nazev>`
+### `delete`
 
+ - Syntax: `avava-mysql delete <nazev>`
  - Popis: Smaže databázi, je nutné použít jméno databáze, ne její referenční popisek. 
  - Příklad: `sudo avava-mysql delete db1234`
 
-### `avava-mysql list`
+### `list`
 
+ - Syntax: `avava-mysql list`
  - Popis: Vypíše všechny vaše databáze.
  - Příklad: `sudo avava-mysql list`
 
-## `avava-psql`
+## avava-psql
+
 Vyžaduje `sudo`: ✅
 
 Skript pro správu PostreSQL databází
