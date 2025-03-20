@@ -4,9 +4,9 @@ Tato stránka obsahuje návody na spuštění různých aplikací. Než začnete
 
 ### Registrace domény
 
-Pro registraci domény referujte na [avava-web příkaz](https://github.com/gyarab/2022svs/wiki/Dokumentace-p%C5%99%C3%ADkaz%C5%AF#avava-web) a případně
+Pro registraci domény referujte na [avava-web příkaz](https://github.com/gyarab/2022svs/wiki/Dokumentace-p%C5%99%C3%ADkaz%C5%AF#avava-web).
 
-Port na kterém vaše aplikace bude běžet je důležitý pro další kroky, proto si ho pro referenci zapište. Lze ho také znovu najít pomocí příkazu [avav-web list](https://github.com/gyarab/2022svs/wiki/Dokumentace-p%C5%99%C3%ADkaz%C5%AF#list)
+Port na kterém vaše aplikace bude běžet je důležitý pro další kroky, proto si ho pro referenci zapište. Lze ho také znovu najít pomocí příkazu [avav-web list](https://github.com/gyarab/2022svs/wiki/Dokumentace-p%C5%99%C3%ADkaz%C5%AF#list).
 
 Pro ověření ještě můžete zkusit adresu otevřít v prohlížeči, ukáže se vám výchozí stránka.
 
