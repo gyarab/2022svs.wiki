@@ -34,3 +34,9 @@ Na portu 443 (HTTPS) a 80 (HTTP) běží [caddy server](https://caddyserver.com/
 
 Caddy si automaticky obstará TLS certifikát, takže bude web fungovat i přes HTTPS. Výchozí nastavení je zkusit nalézt soubor v `/var/caddy.root.d/<domena>/`, a pokud soubor nebyl nalezen, tak zkusit reverse proxy na zvolený port.
 
+## Arabské CTF
+
+Chcete si vyzkoušet svou Linuxovou zručnost? Zkuste naší CTF hru!
+```bash
+$ ssh ctf@svs.gyarab.cz
+```
